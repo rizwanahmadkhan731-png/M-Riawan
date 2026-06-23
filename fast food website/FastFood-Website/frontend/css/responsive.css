@@ -1,0 +1,78 @@
+/* Laptop */
+
+@media(max-width:992px){
+
+.food-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.footer-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.hero-content h1{
+    font-size:55px;
+}
+
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+}
+
+.mobile-menu{
+    display:block;
+}
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.food-grid{
+    grid-template-columns:1fr;
+}
+
+.footer-container{
+    grid-template-columns:1fr;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+.hero-content h1{
+    font-size:35px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.btn{
+    width:100%;
+    text-align:center;
+}
+
+form{
+    padding:25px;
+}
+
+}
